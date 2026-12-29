@@ -1,0 +1,9 @@
+TICKET_ID,TITLE,DESCRIPTION,CREATED_BY,SUPPORT_DEPARTMENT_ID,ASSIGNED_TO,PRIORITY,STATUS,CREATED_AT
+4,Payroll Report Access Denied,Unable to access the monthly payroll report. The system displays an access denied error.,5,3,4,HIGH,IN PROGRESS,2026-12-25T00:00:00
+1,Laptop Wi-Fi Not Connecting,Unable to connect to the office Wi-Fi network. Internet access is unavailable.,3,1,2,MEDIUM,OPEN,2026-12-24T00:00:00
+3,Email Not Sending,Unable to send emails through the company email account. Receiving emails works normally.,3,1,2,LOW,OPEN,2026-12-26T00:00:00
+7,Laptop Keyboard Not Working - Test 2,"Some keys on my laptop keyboard are not responding when I type. I have restarted the laptop, but the issue still persists.",6,1,2,HIGH,OPEN,2026-12-27T00:00:00
+2,Software Application Not Opening,Unable to open the internal company application. It crashes whenever I try to launch it.,5,5,4,HIGH,IN PROGRESS,2026-12-25T00:00:00
+5,Printer Not Responding,Office network printer is not responding to print requests. Documents remain stuck in the print queue.,2,1,4,MEDIUM,RESOLVED,2026-12-22T00:00:00
+8,Monitor Display Flickering - Test 4,My monitor screen flickers intermittently while working. Please investigate.,6,1,,HIGH,OPEN,2026-12-27T16:40:41
+27,Laptop Keyboard Not Working,Some keys on my laptop keyboard are not responding when I type.,6,1,,MEDIUM,OPEN,2026-12-27T00:00:00

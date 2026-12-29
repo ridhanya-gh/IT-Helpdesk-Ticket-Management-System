@@ -1,0 +1,7 @@
+USER_ID,FULL_NAME,EMAIL,ROLE,DEPARTMENT_ID,PHONE,IS_ACTIVE
+4,Divya Raj,divya.raj@example.com,TECHNICIAN,5,,Y
+2,Priya Sharma,priya.sharma@example.com,TECHNICIAN,1,,Y
+1,Arun Kumar,arun.kumar@example.com,ADMIN,1,9876543210,Y
+3,Rahul Kumar,rahul.kumar@example.com,EMPLOYEE,2,9876543211,Y
+5,Karthik S,karthik.s@example.com,EMPLOYEE,3,9876543212,Y
+6,Ridhanya Vengatesh,ridhanyavengatesh@gmail.com,ADMIN,1,,Y
