@@ -48,6 +48,26 @@ These tables are connected through primary key and foreign key relationships.
 
 This project was developed to gain practical experience in Oracle APEX application development, relational database design, SQL, PL/SQL, authentication and authorization, and workflow management.
 
+## Application Screenshots
+
+### Home Dashboard
+![Home Dashboard](Screenshots/01-Home-Dashboard.png)
+
+### Tickets
+![Tickets Page](Screenshots/02-Tickets-Page.png)
+
+### Create Ticket
+![Create Ticket](Screenshots/03-Create-Ticket.png)
+
+### Manage Tickets
+![Manage Tickets](Screenshots/04-Manage-Tickets.png)
+
+### Comments
+![Comments](Screenshots/05-Comments.png)
+
+### Administration
+![Administration](Screenshots/06-Administration.png)
+
 ## Author
 
 Ridhanya V
